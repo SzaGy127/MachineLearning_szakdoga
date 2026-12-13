@@ -1,0 +1,2 @@
+# MachineLearning_szakdoga
+Szakdolgozat jelenlegi állapota
